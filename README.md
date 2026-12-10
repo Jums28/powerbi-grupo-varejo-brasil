@@ -2,6 +2,8 @@
 
 Relatório gerencial de vendas desenvolvido no **Power BI Desktop** durante o curso Profissão: Cientista de Dados da EBAC. O relatório analisa cerca de **1,4 milhão de pedidos** de um grupo varejista brasileiro entre **2019 e 2021**.
 
+![Análise de Vendas](pbi_analise_vendas.png)
+
 ## 🎯 Objetivo
 
 Dar à gestão uma visão completa das vendas:
@@ -61,6 +63,20 @@ erDiagram
 6. **Variação Mensal:** matrizes por região e por departamento, ano a ano e mês a mês.
 7. **Relatório Gerencial (acesso restrito):** gráfico de dispersão animado (valor × ticket médio por departamento ao longo dos meses). O botão que leva a esta página só aparece para usuários autorizados.
 8. **Dicas de ferramenta:** páginas de tooltip com a participação por departamento e por produto.
+
+## 🖼️ Telas
+
+**Meta de Vendas:** realizado contra a meta anual e acumulado do ano
+
+![Meta de Vendas](pbi_meta_vendas.png)
+
+**Ranking por Região:** o usuário escolhe a métrica (percentual, quantidade ou valor)
+
+![Ranking por Região](pbi_ranking_regiao.png)
+
+**Análise dos principais departamentos:** evolução mensal
+
+![Análise Depto Top 3](pbi_top3.png)
 
 ## 🛠️ Ferramentas
 
